@@ -1,40 +1,132 @@
 <!doctype html>
+<!-- pub? landing page. static, no js. the qr poster points here -->
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pub? Find locals to grab a drink with</title>
+<meta name="viewport"    content="width=device-width, initial-scale=1">
 <meta name="description" content="Pub? helps you find locals to grab a drink with. Friends only, not dating.">
+<title>Pub? Find locals to grab a drink with</title>
 <style>
-  :root { --ground: #f6f1ea; --ink: #231a14; --muted: #7a6a5c; --amber: #f3b44a; --stout: #2a1d14; --card: #fffaf3; }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--ground); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 32px; }
-  .logo { width: 88px; height: 88px; border-radius: 50%; background: var(--amber); display: grid; place-items: center; }
-  h1 { font-size: 56px; line-height: 1; margin: 20px 0 10px; letter-spacing: -1px; }
-  .tag { font-size: 21px; color: var(--muted); margin: 0 0 28px; }
-  .get { display: inline-block; background: var(--stout); color: #fff; text-decoration: none; padding: 14px 22px; border-radius: 999px; font-weight: 600; }
-  .get small { display: block; font-weight: 400; opacity: .75; font-size: 13px; }
-  .steps { display: grid; gap: 12px; margin: 40px 0; padding: 0; list-style: none; }
-  .steps li { background: var(--card); border-radius: 18px; padding: 18px 20px; }
-  .steps b { display: block; font-size: 18px; margin-bottom: 2px; }
-  .steps span { color: var(--muted); }
-  h2 { font-size: 22px; margin: 36px 0 8px; }
-  p { margin: 8px 0; }
-  footer { border-top: 1px solid #e4d9cb; margin-top: 40px; padding-top: 16px; font-size: 14px; color: var(--muted); }
-  footer a { color: var(--ink); margin-right: 16px; }
-  a { color: #8a4b0f; }
+  :root {
+    --ground:        #f6f1ea;                       /* app background */
+    --ink:           #231a14;
+    --muted:         #7a6a5c;
+    --amber:         #f3b44a;                       /* logo disc */
+    --stout:         #2a1d14;                       /* button */
+    --card:          #fffaf3;
+    --rule:          #e4d9cb;                       /* footer line */
+    --link:          #8a4b0f;
+  }
+
+  * {
+    box-sizing:      border-box;
+  }
+  body {
+    margin:          0;
+    background:      var(--ground);
+    color:           var(--ink);
+    font:            17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main {
+    max-width:       720px;
+    margin:          0 auto;
+    padding:         40px 16px 32px;                /* top, sides, bottom */
+  }
+
+  .logo {
+    width:           88px;
+    height:          88px;
+    border-radius:   50%;
+    background:      var(--amber);
+    display:         grid;
+    place-items:     center;
+  }
+  h1 {
+    font-size:       56px;
+    line-height:     1;
+    margin:          20px 0 10px;
+    letter-spacing:  -1px;
+  }
+  .tag {
+    font-size:       21px;
+    color:           var(--muted);
+    margin:          0 0 28px;
+  }
+
+  .get {
+    display:         inline-block;
+    background:      var(--stout);
+    color:           #fff;
+    text-decoration: none;
+    padding:         14px 22px;
+    border-radius:   999px;                         /* pill */
+    font-weight:     600;
+  }
+  .get small {
+    display:         block;
+    font-weight:     400;
+    opacity:         .75;
+    font-size:       13px;
+  }
+
+  .steps {
+    display:         grid;
+    gap:             12px;
+    margin:          40px 0;
+    padding:         0;
+    list-style:      none;
+  }
+  .steps li {
+    background:      var(--card);
+    border-radius:   18px;
+    padding:         18px 20px;
+  }
+  .steps b {
+    display:         block;
+    font-size:       18px;
+    margin-bottom:   2px;
+  }
+  .steps span {
+    color:           var(--muted);
+  }
+
+  h2 {
+    font-size:       22px;
+    margin:          36px 0 8px;
+  }
+  p {
+    margin:          8px 0;
+  }
+
+  footer {
+    border-top:      1px solid var(--rule);
+    margin-top:      40px;
+    padding-top:     16px;
+    font-size:       14px;
+    color:           var(--muted);
+  }
+  footer a {
+    color:           var(--ink);
+    margin-right:    16px;
+  }
+  a {
+    color:           var(--link);
+  }
 </style>
 </head>
 <body>
 <main>
+  <!-- mug, 24x24 grid: body, handle, foam -->
   <div class="logo" aria-hidden="true">
-    <svg width="48" height="48" viewBox="0 0 24 24" fill="#231a14"><path d="M5 9h10v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9zm10 2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-2h2v-2h-2v-2zM6.5 3.5a3 3 0 0 1 4.4-1A3 3 0 0 1 16 5a2.5 2.5 0 0 1-1 4H5.5A2.75 2.75 0 0 1 6.5 3.5z"/></svg>
+    <svg width="48" height="48" viewBox="0 0 24 24" fill="#231a14"><path d="
+      M5 9h10v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V9z
+      m10 2h2a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-2h2v-2h-2v-2z
+      M6.5 3.5a3 3 0 0 1 4.4-1A3 3 0 0 1 16 5a2.5 2.5 0 0 1-1 4H5.5A2.75 2.75 0 0 1 6.5 3.5z"/></svg>
   </div>
   <h1>Pub?</h1>
   <p class="tag">Find locals to grab a drink with. Friends only.</p>
 
-  <!-- PLAY_LINK: swap href and text once the store listing is live -->
+  <!-- store link: swap href and text once the play listing is live -->
   <a class="get" href="#soon" id="get">Coming soon to Google Play<small>Android. iPhone later.</small></a>
 
   <ul class="steps">
