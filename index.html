@@ -98,6 +98,26 @@
     margin:          8px 0;
   }
 
+  .share {
+    display:         flex;
+    gap:             20px;
+    flex-wrap:       wrap;                          /* qr above text on narrow phones */
+    align-items:     center;
+    background:      var(--card);
+    border-radius:   18px;
+    padding:         18px 20px;
+    margin:          12px 0;
+  }
+  .share img {
+    width:           132px;
+    height:          132px;
+    flex:            none;
+  }
+  .share ul {
+    margin:          6px 0 0;
+    padding-left:    20px;
+  }
+
   footer {
     border-top:      1px solid var(--rule);
     margin-top:      40px;
@@ -140,6 +160,20 @@
 
   <h2>Staying safe</h2>
   <p>Pub? is for people 18 and over. Profiles can be photo-verified, you can block or report anyone, and you can share your plans with someone you trust. Always meet in a public place.</p>
+
+  <h2>Spread the word</h2>
+  <div class="share">
+    <img src="share/Pub-qr.svg" alt="QR code for the Pub? install page">
+    <div>
+      <p>Put Pub? up at your local. The QR code opens the install page.</p>
+      <ul>
+        <li><a href="share/Pub-poster-A4.pdf" download>A4 poster (PDF, for printing)</a></li>
+        <li><a href="share/Pub-poster-A4.png" download>A4 poster (PNG)</a></li>
+        <li><a href="share/Pub-qr.png" download>QR code (PNG)</a></li>
+        <li><a href="share/Pub-qr.svg" download>QR code (SVG, any size)</a></li>
+      </ul>
+    </div>
+  </div>
 
   <footer>
     <a href="install.html">Install on Android</a>
